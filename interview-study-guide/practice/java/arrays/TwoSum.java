@@ -1,9 +1,9 @@
 package practice.java.arrays;
 
 /**
- * Problem: 001_two_sum
- * Description:
- *   Given an integer array and a target, return indices of two numbers that add up to target.
+ * 题目：001 两数之和
+ * 题目描述：
+ *   给定整数数组和目标值，返回和为目标值的两个数的下标。
  */
 
 public class TwoSum {

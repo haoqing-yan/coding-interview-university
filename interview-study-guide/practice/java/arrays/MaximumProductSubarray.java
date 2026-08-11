@@ -1,7 +1,7 @@
 /**
- * Problem: 006_maximum_product_subarray
- * Description:
- *   Find the contiguous subarray with the largest product and return the product value.
+ * 题目：006 乘积最大子数组
+ * 题目描述：
+ *   找出乘积最大的连续子数组并返回该乘积。
  */
 
 public class MaximumProductSubarray {

@@ -7,7 +7,6 @@ package practice.java.arrays;
  */
 
 public class ProductOfArrayExceptSelf {
-    // TODO: implement
 
     public static void main(String[] args) {
         int[] nums = {1, 2, 3, 4};

@@ -1,3 +1,5 @@
+package practice.java.arrays;
+
 /**
  * 题目：006 乘积最大子数组
  * 题目描述：

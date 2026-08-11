@@ -1,0 +1,11 @@
+﻿/**
+ * 题目：006 乘积最大子数组
+ * 题目描述：
+ *   找出乘积最大的连续子数组并返回该乘积。
+ */
+
+export function solve(): void {
+  // TODO: implement
+}
+
+

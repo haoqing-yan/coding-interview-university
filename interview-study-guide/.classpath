@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+  <classpathentry kind="src" path="" excluding="practice/java/backtracking/|practice/java/dynamic-programming/|practice/java/graphs/|practice/java/greedy/|practice/java/hashing/|practice/java/linked-list/|practice/java/sorting-searching/|practice/java/stack-queue/|practice/java/trees/|.jdt-bin/"/>
+  <classpathentry kind="src" path="practice/java/backtracking"/>
+  <classpathentry kind="src" path="practice/java/dynamic-programming"/>
+  <classpathentry kind="src" path="practice/java/graphs"/>
+  <classpathentry kind="src" path="practice/java/greedy"/>
+  <classpathentry kind="src" path="practice/java/hashing"/>
+  <classpathentry kind="src" path="practice/java/linked-list"/>
+  <classpathentry kind="src" path="practice/java/sorting-searching"/>
+  <classpathentry kind="src" path="practice/java/stack-queue"/>
+  <classpathentry kind="src" path="practice/java/trees"/>
+  <classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+  <classpathentry kind="output" path=".jdt-bin"/>
+</classpath>
